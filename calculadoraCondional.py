@@ -27,12 +27,24 @@ while True:
         num1 = input("Ingresa el primer número: ")
         num1 = int(num1)
         num2 = input("Ingresa el segundo número: ")
+        num2 = int(num2)
         print("El resultado de la resta es:",num1-num2)
     elif opcion == "3"
         num1 = input("Ingresa el primer número: ")
         num1 = int(num1)
-        num2 = input(Ingresa )
-    
+        num2 = input("Ingresa  el segundo número:  ")
+        num2 = int(num2)
+        print("E l resultado de la multiplicación es:",num1*num2)
+
+    elif opcion == "4"
+        num1 = input("Ingresa el primer número: ")
+        num1 = int(num1)
+        num2 = input("Ingresa el segundo el segundo número: ")
+        num2 = int(num2)
+        print("El resultado de la división es:",num1/num2)
+    elif opcion == "5" 
+        num1 = input
+
     elif opcion == "7":
         print("¡Gracias por usar la calculadora!")
         break
